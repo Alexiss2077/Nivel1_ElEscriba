@@ -10,7 +10,7 @@ public partial class Form1 : Form
         lblTamanio.Text = $"Tamaño de cada registro: {Ciudadano.Tamanio} bytes  (Id:4 + Nombre:50 + Edad:4)";
     }
 
-    // ── Guardar ──────────────────────────────────────────────────
+    // Guardar 
     private void btnGuardar_Click(object sender, EventArgs e)
     {
         if (!int.TryParse(txtId.Text, out int id) ||
@@ -32,7 +32,7 @@ public partial class Form1 : Form
         ActualizarInfo();
     }
 
-    // ── Leer ─────────────────────────────────────────────────────
+    //Leer
     private void btnLeer_Click(object sender, EventArgs e)
     {
         if (!int.TryParse(txtPosicion.Text, out int posicion))
@@ -55,7 +55,7 @@ public partial class Form1 : Form
         }
     }
 
-    // ── Generar datos de prueba ──────────────────────────────────
+    //Generar datos de prueba 
     private void btnGenerar_Click(object sender, EventArgs e)
     {
         string[] nombres = ["Ana García", "Luis López", "María Martínez", "Carlos Rodríguez",
@@ -72,10 +72,10 @@ public partial class Form1 : Form
         ActualizarInfo();
     }
 
-    // ── Limpiar lista ────────────────────────────────────────────
+    //Limpiar lista 
     private void btnLimpiar_Click(object sender, EventArgs e) => lstResultados.Items.Clear();
 
-    // ── Actualizar etiqueta de info ──────────────────────────────
+    //Actualizar etiqueta de info 
     private void ActualizarInfo()
     {
         lblInfo.Text = $"Archivo: ciudadanos.dat  |  Registros: {gestor.ContarRegistros()}  |  Tamaño: {gestor.TamanioBytes()} bytes";
